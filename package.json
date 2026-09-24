@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-sender",
+  "version": "1.0.0",
+  "private": true,
+  "description": "پنل ارسال پیام از اکانت شخصی واتساپ با آپلود اکسل، ارسال دسته‌ای کنترل‌شده و گزارش اکسل",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "baileys": "6.17.16",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jimp": "^0.16.13",
+    "multer": "^1.4.5-lts.1",
+    "pino": "^9.4.0",
+    "qrcode": "^1.5.4",
+    "xlsx": "^0.18.5"
+  }
+}
